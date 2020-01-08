@@ -25,6 +25,6 @@ While working we have been implementing paired programming, splitting into two p
 
 We’ve also been using Trello to note down and keep track of our user stories, which we split into separate categories for clarity. 
 
-
+file:///Users/tenzinball/Crawl.wiki/images/IMG_1972.jpg
 
 
