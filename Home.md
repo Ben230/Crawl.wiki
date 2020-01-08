@@ -23,7 +23,9 @@ We have been meeting at 10am every morning for a stand-up, and have planned to h
 
 While working we have been implementing paired programming, splitting into two pairs to tackle tasks. 
 
-We’ve also been using Trello to note down and keep track of our user stories, which we split into separate categories for clarity. 
+We’ve also been using Trello to note down and keep track of story mapping, which we split into separate categories for clarity. 
+
+Also have been making sure to create new branches and merge 
 
 file:///Users/tenzinball/Crawl.wiki/images/IMG_1972.jpg
 
