@@ -1,10 +1,10 @@
 # Welcome to the Crawl wiki!
 
-Pub Crawl is an app to help you and your friends make a highly optimised pub crawl experience!
+Crawl is an app to help you and your friends make a highly optimised pub crawl experience!
 
 ## Tech Stack 
 
-We are using Next.js to create a server side react application. 
+We were all eager to have a React front end for our pub crawl planner web app. We chose to use Next.js to act as a backend, as it offers server rendering and easy-to-use routing for our pages. It also has built in API helper functions so Next was an ideal choice.
 
 ## Testing
 Jest for unit testing
