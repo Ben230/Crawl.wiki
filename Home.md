@@ -25,9 +25,6 @@ While working we have been implementing paired programming, splitting into two p
 
 We’ve also been using Trello to note down and keep track of our user stories, which we split into separate categories for clarity. 
 
-https://files.slack.com/files-pri/T03ALA7H4-FS28JNRD1/img_1974.jpg
-https://files.slack.com/files-pri/T03ALA7H4-FS28JMHR9/img_1972.jpg
-https://files.slack.com/files-pri/T03ALA7H4-FSD8V5EN8/img_1975.jpg
-https://files.slack.com/files-pri/T03ALA7H4-FSFJ5HGNB/img_1976.jpg
+
 
 
